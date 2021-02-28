@@ -1,6 +1,4 @@
 # About the server:
-![](C\Users\Bethany\Downloads\server-Harry-green.svg)
-
 ## Basic Info:
 
 System: Debian 10 x64
