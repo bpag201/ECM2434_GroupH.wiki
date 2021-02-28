@@ -23,10 +23,11 @@ Nginx
 
 PHP 7.4 with OPcache
 
-MySQL 8.0
+### MySQL 8.0
 
-**DB Username:** root
-**DB Password:** grouph
+* **DB Username:** root
+* **DB Password:** grouph
+
 phpMyAdmin
 
 ### setup code:
