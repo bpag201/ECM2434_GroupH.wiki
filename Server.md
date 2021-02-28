@@ -1,5 +1,5 @@
 # About the server:
-serverHarry
+![](C\Users\Bethany\Downloads\server-Harry-green.svg)
 
 ## Basic Info:
 
