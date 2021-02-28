@@ -1,5 +1,5 @@
 # About the server:
-Server set up by Harry Wang (Harry813)
+Server set up by Harry Wang ([Harry813](https://github.com/Harry813))
 ## Basic Info:
 
 **System:** Debian 10 x64
